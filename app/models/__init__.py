@@ -1,0 +1,1 @@
+from app.models.user import User  # ensures model is imported when metadata.create_all runs
